@@ -145,14 +145,4 @@ All random seeds are fixed (`random_state=42`). Re-running the notebook on the s
 
 ---
 
-## Files to submit
 
-1. `notebooks/Airline_Loyalty_Profile_Matching.ipynb` (the executable analysis)
-2. `report/Technical_Report.docx` (the 9-page report)
-3. `streamlit_app/app.py` (the prototype)
-4. `README.md`
-
-Optional but supporting:
-- `outputs/customer_scores_and_actions.csv` (the scored base)
-- `pipeline_v4.py` (the standalone pipeline)
-- `requirements.txt` (the environment spec)
