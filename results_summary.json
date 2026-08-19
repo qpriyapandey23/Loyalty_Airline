@@ -1,0 +1,41 @@
+{
+  "best_model": "GradientBoosting",
+  "best_auc": 0.9297094212203357,
+  "all_results": {
+    "LogisticRegression": {
+      "auc": 0.8989870166928235,
+      "pr_auc": 0.630341495939649
+    },
+    "RandomForest": {
+      "auc": 0.8772953292856274,
+      "pr_auc": 0.6167648840436759
+    },
+    "GradientBoosting": {
+      "auc": 0.9297094212203357,
+      "pr_auc": 0.7932639891036416
+    },
+    "XGBoost": {
+      "auc": 0.9289167895245795,
+      "pr_auc": 0.7776818368613184
+    },
+    "LightGBM": {
+      "auc": 0.9190723038632869,
+      "pr_auc": 0.7711043871418318
+    },
+    "Ensemble_Top3": {
+      "auc": 0.929426715915516,
+      "pr_auc": 0.7907995958417103
+    }
+  },
+  "churn_rate": 0.04211557296767875,
+  "n_eligible": 15315,
+  "n_churned": 645,
+  "top_10pct_capture": 0.8449612403100775,
+  "cluster_to_name": {
+    "0": "Champions",
+    "2": "Loyal Regulars",
+    "1": "At-Risk Valuables",
+    "4": "Casual Flyers",
+    "3": "Hibernating"
+  }
+}
